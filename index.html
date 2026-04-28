@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arena One</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero" aria-label="Game introduction">
+        <p class="eyebrow">Browser FPS Arena</p>
+        <h1>Arena One</h1>
+        <p>
+          Drop into a neon training arena and duel one computer opponent. Use the
+          arrow keys to move and turn, then hit space bar to fire.
+        </p>
+      </section>
+
+      <section class="game-card" aria-label="Playable arena game">
+        <canvas id="game" width="960" height="540" aria-label="Arena One game canvas"></canvas>
+
+        <div class="hud">
+          <div>
+            <span>Player</span>
+            <strong id="playerHealth">100</strong>
+          </div>
+          <div>
+            <span>Opponent</span>
+            <strong id="enemyHealth">100</strong>
+          </div>
+          <div>
+            <span>Status</span>
+            <strong id="statusText">Ready</strong>
+          </div>
+          <div class="map-panel">
+            <span>Map</span>
+            <canvas id="minimap" width="180" height="180" aria-label="Arena minimap"></canvas>
+          </div>
+        </div>
+
+        <div class="controls">
+          <span>Up / Down move</span>
+          <span>Left / Right turn</span>
+          <span>Shift + Left / Right strafe</span>
+          <span>Space shoot</span>
+          <button id="restart" type="button">Restart Match</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/game.js"></script>
+  </body>
+</html>
